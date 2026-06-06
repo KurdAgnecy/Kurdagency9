@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kurd Agency | Connect</title>
+
+    <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+    var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+    ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.load('D7D1KMRC77U0MJ45VCH0'); 
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+        
+        html, body { 
+            height: 100%; 
+            width: 100%; 
+            overflow: hidden; 
+            background-color: #030805;
+        }
+
+        body { 
+            background: linear-gradient(135deg, #030805 0%, #081c10 50%, #040d07 100%);
+            position: relative;
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            color: #fff;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; right: -50%; bottom: -50%;
+            background: radial-gradient(circle at 30% 30%, rgba(37, 211, 102, 0.08) 0%, transparent 40%),
+                        radial-gradient(circle at 70% 70%, rgba(18, 77, 45, 0.15) 0%, transparent 50%);
+            animation: pulseBg 8s infinite alternate ease-in-out;
+            z-index: 0;
+        }
+
+        @keyframes pulseBg {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(1.1); opacity: 1; }
+        }
+
+        .main-wrapper {
+            position: relative;
+            z-index: 1;
+            width: 100%; 
+            height: 100%; 
+            max-width: 420px;
+            padding: 25px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; 
+            text-align: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 24px;
+            padding: 30px 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            margin: auto 0;
+        }
+
+        .top-brand-small {
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: #25d366;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px rgba(37, 211, 102, 0.3);
+        }
+
+        .phone-container {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .phone-ring-svg {
+            width: 40px;
+            height: 40px;
+            fill: #25d366;
+            animation: shakePhone 0.6s infinite alternate ease-in-out;
+            filter: drop-shadow(0 0 8px rgba(37, 211, 102, 0.6));
+            z-index: 2;
+        }
+
+        .ring-waves {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 2px solid rgba(37, 211, 102, 0.35);
+            border-radius: 50%;
+            animation: waveOut 1.6s infinite ease-out;
+            z-index: 1;
+        }
+        
+        .ring-waves:nth-child(2) {
+            animation-delay: 0.6s;
+        }
+
+        @keyframes shakePhone {
+            0% { transform: rotate(-10deg) scale(0.95); }
+            100% { transform: rotate(10deg) scale(1.05); }
+        }
+
+        @keyframes waveOut {
+            0% { transform: scale(0.5); opacity: 1; }
+            100% { transform: scale(1.2); opacity: 0; }
+        }
+
+        .instruction {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-top: 20px;
+            color: #ffffff;
+            line-height: 1.6;
+            letter-spacing: -0.5px;
+        }
+
+        .arrow-down-svg {
+            width: 36px;
+            height: 36px;
+            margin: 15px auto 20px auto;
+            fill: rgba(255, 255, 255, 0.4);
+            animation: bounceDown 1.5s infinite ease-in-out;
+        }
+
+        @keyframes bounceDown {
+            0%, 100% { transform: translateY(0); opacity: 0.4; }
+            50% { transform: translateY(10px); opacity: 1; filter: drop-shadow(0 0 5px #25d366); }
+        }
+
+        .link-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 10px;
+        }
+
+        .link-item {
+            display: flex; 
+            align-items: center;
+            padding: 18px 20px;
+            border-radius: 18px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 700;
+            font-size: 1.25rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .link-item.whatsapp {
+            background: linear-gradient(135deg, #1ebd59 0%, #128c41 100%);
+            box-shadow: 0 8px 24px rgba(30, 189, 89, 0.3), inset 0 1px 0 rgba(255,255,255,0.2);
+        }
+
+        .link-item.phone-btn {
+            background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+            box-shadow: 0 8px 24px rgba(0, 122, 255, 0.3), inset 0 1px 0 rgba(255,255,255,0.2);
+        }
+
+        .link-item:active {
+            transform: scale(0.97);
+            opacity: 0.9;
+        }
+
+        .link-item svg {
+            width: 34px;
+            height: 34px;
+            margin-left: 15px;
+            fill: #fff;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+        }
+
+        .link-item span { flex-grow: 1; text-align: right; display: flex; flex-direction: column; }
+        .link-item small { display: block; font-size: 1.05rem; opacity: 0.9; direction: ltr; margin-top: 2px; font-weight: 500; }
+
+        .footer-section {
+            padding: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 20px;
+            text-decoration: none;
+            display: block;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            transition: background 0.3s;
+        }
+
+        .footer-section:active {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-brand { font-size: 0.95rem; font-weight: 800; color: #fff; letter-spacing: 1.5px; }
+        .footer-slogan { font-size: 0.7rem; color: #aaa; margin: 5px 0 8px 0; font-weight: 400; }
+        .contact-us-text { font-size: 0.65rem; color: #25d366; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="top-brand-small">Kurd Agency</div>
+
+        <div class="glass-card">
+            <div class="header-section">
+                <div class="phone-container">
+                    <div class="ring-waves"></div>
+                    <div class="ring-waves"></div>
+                    <svg class="phone-ring-svg" viewBox="0 0 24 24">
+                        <path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a1 1 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM5.03 5h1.5c.07.88.22 1.75.45 2.58l-.92.92A15.035 15.035 0 0 1 5.03 5zM19 18.97c-.88-.07-1.75-.22-2.58-.45l-.92.92a15.035 15.035 0 0 1-1.5-1.08v1.51z"/>
+                    </svg>
+                </div>
+                
+                <p class="instruction">پەیوەندی بکە لە ڕێگەی وەتسئەپ یان تەلەفۆن</p>
+                
+                <svg class="arrow-down-svg" viewBox="0 0 24 24">
+                    <path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/>
+                </svg>
+            </div>
+
+            <div class="link-container">
+                <!-- دوگمەی وەتسئەپ -->
+                <a href="https://wa.me/9647761518278" class="link-item whatsapp" onclick="ttq.track('Contact');">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m4.75 11.5c-.26-.13-1.53-.76-1.77-.85-.23-.09-.4-.13-.57.13-.17.27-.66.85-.81 1.02-.15.17-.3.19-.56.06-.26-.13-1.1-.4-2.1-1.29-.77-.69-1.3-1.53-1.45-1.79-.15-.26-.02-.4.11-.53.12-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.21.88 2.39 1 2.56.12.17 1.73 2.64 4.19 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.47-.07 1.53-.63 1.74-1.23.21-.6.21-1.12.15-1.23-.06-.11-.22-.17-.48-.3Z"/>
+                    </svg>
+                    <span>وەتسئەپ <small>0776 151 8278</small></span>
+                </a>
+
+                <!-- دوگمەی تەلەفۆن -->
+                <a href="tel:07761518278" class="link-item phone-btn" onclick="ttq.track('Contact');">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82C16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/>
+                    </svg>
+                    <span>پەیوەندی تەلەفۆنی <small>0776 151 8278</small></span>
+                </a>
+            </div>
+        </div>
+
+        <!-- بەشی خوارەوەی جێگیر (قەت دەستکاری ناکرێت) -->
+        <a href="https://api.whatsapp.com/send?phone=9647510386174" class="footer-section" onclick="ttq.track('Contact');">
+            <div class="footer-brand">KURD AGENCY</div>
+            <p class="footer-slogan">گەورەکردنی کارەکەت لەگەڵ ئێمە ئاسانە</p>
+            <div class="contact-us-text">Contact us</div>
+        </a>
+    </div>
+
+</body>
+</html>
